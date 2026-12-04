@@ -1,0 +1,6 @@
+{
+  "name": "StudyPlan — Student Task Manager",
+  "description": "A clean, beginner-friendly Student Task Manager to organize assignments, due dates, priorities, and completed coursework.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
